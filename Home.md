@@ -117,7 +117,7 @@ L'équipe échange dans **[Discussions](https://github.com/beezzy-coach/Kinetik/
 
 ## 🤝 Contribuer
 
-Lisez [Contribuer](Contribuer), choisissez un ticket `good first issue` dans la colonne **À faire** du kanban et lancez-vous !
+Lisez [Contribuer](Contribuer), choisissez un ticket 🟢 dans la colonne **À faire** du kanban et lancez-vous !
 
 ## 📄 Licence
 
