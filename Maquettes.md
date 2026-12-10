@@ -194,6 +194,3 @@ DashboardPage
 │ [ Retour au tableau de bord ]         │
 └───────────────────────────────────────┘
 ```
-
----
-_Source : [`WIREFRAMES.md`](https://github.com/beezzy-coach/Kinetik/blob/main/WIREFRAMES.md) — la version du dépôt fait référence._
