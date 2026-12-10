@@ -111,6 +111,3 @@ Les identifiants `F-xx` sont référencés dans [BACKLOG.md](Backlog).
 | **Ramp rate** | Progression de la CTL sur 7 jours. Trop élevée = risque de blessure. |
 | **FC de réserve** | FC max − FC de repos. |
 | **OAuth** | Protocole par lequel l'utilisateur autorise Kinetik à lire son compte Strava sans donner son mot de passe. |
-
----
-_Source : [`SPECIFICATIONS.md`](https://github.com/beezzy-coach/Kinetik/blob/main/SPECIFICATIONS.md) — la version du dépôt fait référence._
