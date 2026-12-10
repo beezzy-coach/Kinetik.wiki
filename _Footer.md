@@ -1,1 +1,1 @@
-Kinetik · documentation synchronisée avec le dépôt (10/12/2026) · [Code source](https://github.com/beezzy-coach/Kinetik)
+Kinetik · documentation tenue à jour par l'équipe : n'hésitez pas à la modifier (bouton Edit) · [Code source](https://github.com/beezzy-coach/Kinetik)
