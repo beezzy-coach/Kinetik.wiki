@@ -55,6 +55,3 @@ Le jeton d'accès expire au bout de quelques heures : avant chaque appel, si `ex
 ## 4. Travailler sans Strava
 
 Avec `USE_MOCK_STRAVA=true` (valeur par défaut), le seed génère ~6 mois d'activités factices au format Strava. Tous les tickets sauf KIN-012, KIN-013, KIN-019 et KIN-020 se font sans compte Strava. Pour tester l'import sans réseau, mockez les réponses HTTP (`respx`) à partir des exemples JSON de la référence de l'API.
-
----
-_Source : [`docs/STRAVA.md`](https://github.com/beezzy-coach/Kinetik/blob/main/docs/STRAVA.md) — la version du dépôt fait référence._
