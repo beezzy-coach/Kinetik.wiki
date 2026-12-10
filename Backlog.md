@@ -442,6 +442,3 @@ KIN-022 (CI) ──▶ KIN-018 (types OpenAPI + tests front)
 - [ ] Badge de statut dans le README ; règle de protection de `main` documentée dans CONTRIBUTING.md.
 
 **Fichiers concernés :** `.github/workflows/ci.yml` (à créer)
-
----
-_Source : [`BACKLOG.md`](https://github.com/beezzy-coach/Kinetik/blob/main/BACKLOG.md) — la version du dépôt fait référence._
