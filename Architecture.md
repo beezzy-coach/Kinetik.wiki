@@ -166,6 +166,3 @@ Les tests marqués `@pytest.mark.skip(reason="KIN-0XX ...")` décrivent le compo
 - Webhooks Strava plutôt que synchronisation manuelle (KIN-020).
 - Tâches de fond (import initial long) avec une file (RQ / Celery) si besoin.
 - Déploiement (Render, Fly.io ou Scaleway) avec base managée.
-
----
-_Source : [`ARCHITECTURE.md`](https://github.com/beezzy-coach/Kinetik/blob/main/ARCHITECTURE.md) — la version du dépôt fait référence._
